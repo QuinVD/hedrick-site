@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hedrick is the Webflow agency leading startups and enterprises trust to build powerful, responsive websites. Hire our team of Webflow designers and developers for one-time projects or ongoing support.">
 <meta name="robots" content="noindex, nofollow">
 <title>Hedrick: updated website (draft)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -459,22 +460,22 @@ var logoHTML=LOGOS.map(function(l){return '<img src="/img/clients/'+l[0]+'" alt=
 track.innerHTML=logoHTML+logoHTML;
 
 // menus
-var menuHTML=SERVICES.map(function(s){return '<a href="#/services/'+s.slug+'">'+esc(s.nav)+'</a>';}).join("");
+var menuHTML=SERVICES.map(function(s){return '<a href="/services/'+s.slug+'/">'+esc(s.nav)+'</a>';}).join("");
 document.getElementById("svc-menu").innerHTML=menuHTML;
 document.getElementById("svc-menu-m").innerHTML=menuHTML;
 
 // service cards on home
 document.getElementById("svc-cards").innerHTML=SERVICES.map(function(s,i){
-  return '<a class="reveal" href="#/services/'+s.slug+'"><div class="row"><span>'+esc(s.nav)+'</span><span class="arr">→</span></div></a>';
+  return '<a class="reveal" href="/services/'+s.slug+'/"><div class="row"><span>'+esc(s.nav)+'</span><span class="arr">→</span></div></a>';
 }).join("");
 
 function renderService(s){
   var h='<div class="wrap page-h">'
-   +'<p class="crumb"><a href="#/">Hedrick</a> / Services / '+esc(s.nav)+'</p>'
+   +'<p class="crumb"><a href="/">Hedrick</a> / Services / '+esc(s.nav)+'</p>'
    +'<p class="eyebrow" style="margin-top:28px">'+esc(s.eyebrow)+'</p>'
    +'<h1>'+esc(s.h1)+'</h1>'
    +s.intro.map(function(p){return '<p class="lead" style="margin-bottom:18px">'+esc(p)+'</p>';}).join("")
-   +'<div class="btns"><a class="btn red" href="#contact">Start your project</a><a class="btn line" href="#/">Back to Hedrick</a></div>'
+   +'<div class="btns"><a class="btn red" href="#contact">Start your project</a><a class="btn line" href="/">Back to Hedrick</a></div>'
    +'</div>';
   if(s.why){
     h+='<div class="wrap block"><h2>'+esc(s.whyTitle)+'</h2><p class="lead">'+esc(s.whyLead)+'</p><div class="grid">'

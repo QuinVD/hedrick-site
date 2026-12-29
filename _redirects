@@ -1,4 +1,4 @@
-# Staging is one page (index.html). Deep links to services load it and open the right service.
-/services/* /index.html 200
-/resources /index.html 200
-/resources/ /index.html 200
+# Service pages are real files at /services/<slug>/.
+# The old /resources page now lives in the homepage Resources section.
+/resources / 301
+/resources/ / 301
