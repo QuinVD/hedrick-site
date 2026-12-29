@@ -19,7 +19,7 @@ header.scrolled{box-shadow:0 8px 24px rgba(0,0,0,.07)}
 nav>a.lnk.active{color:var(--red)}
 nav>a.lnk.active::after{width:100%}
 .dd.open>button{color:var(--red)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px;padding:0 clamp(20px,3vw,48px)}
 .logo{font-weight:800;font-size:44px;color:var(--red);letter-spacing:-.02em;line-height:1}
 nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
 nav>a.lnk,.dd>button{background:none;border:0;font:inherit;color:var(--ink);cursor:pointer;padding:0;position:relative}
@@ -113,7 +113,7 @@ section{padding:112px 0}
 
 .svc-list>a:hover .row{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.09);border-color:transparent}
 
-.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:48px}
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:48px}
 .tile{border-radius:20px;min-height:380px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;font-weight:700;font-size:22px;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .tile:hover{transform:scale(1.02) rotate(-.4deg)}
 .shot{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.12);background:#fff;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
@@ -125,6 +125,8 @@ section{padding:112px 0}
 .q p{margin:14px 0 12px;font-size:15px;color:var(--ink)}
 .who{display:flex;gap:12px;align-items:center}
 .who i{font-style:normal;width:40px;height:40px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--muted);flex:none}
+.who .av{width:56px;height:56px;border-radius:50%;background:#e9e7e2;display:grid;place-items:center;flex:none;overflow:hidden}
+.who .av svg{width:60%;height:60%;fill:#a9a59c}
 .who b{display:block;font-size:15px}
 .who small{display:block;color:var(--muted);font-size:13px}
 .stars{color:#f5b400;letter-spacing:2px;font-size:15px;margin-top:auto;padding-top:14px}
@@ -188,6 +190,7 @@ footer a{color:#fff}
   .tile{min-height:280px}
   .step{grid-template-columns:1fr}
   .quotes{grid-template-columns:1fr}
+  .work{grid-template-columns:1fr}
   .q{min-height:0}
   .rcard{flex-basis:270px}
 }
@@ -197,7 +200,7 @@ footer a{color:#fff}
 <body>
 <div class="prog" id="prog"></div>
 <header>
-  <div class="wrap bar">
+  <div class="bar">
     <a class="logo" href="#/">Hedrick</a>
     <nav class="desk">
       <a class="lnk" href="#why">Why Hedrick?</a>
@@ -268,15 +271,15 @@ footer a{color:#fff}
     <h2 class="reveal">What our clients are saying</h2>
     <p class="lead reveal">Some nice things people have said about our work.</p>
     <div class="quotes">
-      <div class="q reveal"><div class="who"><span><b>Simon Rogers</b><small>Founder, ALBC</small></span></div><p>Hedrick has become one of our most trusted and valued partners, and have been a dream to work with.</p><div class="stars">★★★★★</div></div>
-      <div class="q reveal"><div class="who"><span><b>Rani Mavram</b><small>CEO, Complete.so</small></span></div><p>We loved working with Hedrick to take an iterative approach on our website.</p><div class="stars">★★★★★</div></div>
-      <div class="q reveal"><div class="who"><span><b>Regan Haas</b><small>Strategic Opportunities, FalconX</small></span></div><p>Hedrick approached our website build with creativity and technical prowess. Their dedication to customer satisfaction and professionalism makes them an outstanding choice for web development.</p><div class="stars">★★★★★</div></div>
-      <div class="q reveal"><div class="who"><span><b>Juan Ravagli</b><small>Enterprise Partnerships, Webflow</small></span></div><p>I’ve had the opportunity of working with Hedrick on numerous complex Webflow migration projects. They bring a very high level of expertise – you can trust them to deliver top-notch results every time. I highly recommend them to any company looking for a dependable and skilled Webflow Enterprise partner.</p><div class="stars">★★★★★</div></div>
-      <div class="q reveal"><div class="who"><span><b>Webflow</b><small>@webflow</small></span></div><p>Amazing work, as always!</p><div class="likes">♡ 3</div></div>
-      <div class="q reveal"><div class="who"><span><b>Annette Herz</b><small>Partner, Compass Marketing</small></span></div><p>Hedrick helped us to prioritize what needed to be done to "fix" our website and was able to make the revisions far faster than we could have ever done. They allowed us to focus on our business by taking this off of our "to do" list.</p><div class="stars">★★★★★</div></div>
-      <div class="q reveal"><div class="who"><span><b>Eric Migicovsky</b><small>@ericmigi</small></span></div><p>Thanks for all the sweet webpages over the years! Here's to many more</p><div class="likes">♡ 4</div></div>
-      <div class="q reveal"><div class="who"><span><b>Juan Agrón</b><small>Designer, Recidiviz</small></span></div><p>Hedrick’s flexibility and tactical approach makes them a pleasure to work with.</p><div class="stars">★★★★★</div></div>
-      <div class="q reveal"><div class="who"><span><b>Eric Slesinger</b><small>VC</small></span></div><p>Our Webflow CMS is super easy for us to use and its modularity will help as we grow. Working with Hedrick was easy: they’re responsive via asynchronous written communication and live calls.</p><div class="stars">★★★★★</div></div>
+      <div class="q reveal"><div class="who"><i class="av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4.5"/><path d="M3.5 22c0-4.9 3.9-8 8.5-8s8.5 3.1 8.5 8z"/></svg></i><span><b>Simon Rogers</b><small>Founder, ALBC</small></span></div><p>Hedrick has become one of our most trusted and valued partners, and have been a dream to work with.</p><div class="stars">★★★★★</div></div>
+      <div class="q reveal"><div class="who"><i class="av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4.5"/><path d="M3.5 22c0-4.9 3.9-8 8.5-8s8.5 3.1 8.5 8z"/></svg></i><span><b>Rani Mavram</b><small>CEO, Complete.so</small></span></div><p>We loved working with Hedrick to take an iterative approach on our website.</p><div class="stars">★★★★★</div></div>
+      <div class="q reveal"><div class="who"><i class="av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4.5"/><path d="M3.5 22c0-4.9 3.9-8 8.5-8s8.5 3.1 8.5 8z"/></svg></i><span><b>Regan Haas</b><small>Strategic Opportunities, FalconX</small></span></div><p>Hedrick approached our website build with creativity and technical prowess. Their dedication to customer satisfaction and professionalism makes them an outstanding choice for web development.</p><div class="stars">★★★★★</div></div>
+      <div class="q reveal"><div class="who"><i class="av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4.5"/><path d="M3.5 22c0-4.9 3.9-8 8.5-8s8.5 3.1 8.5 8z"/></svg></i><span><b>Juan Ravagli</b><small>Enterprise Partnerships, Webflow</small></span></div><p>I’ve had the opportunity of working with Hedrick on numerous complex Webflow migration projects. They bring a very high level of expertise – you can trust them to deliver top-notch results every time. I highly recommend them to any company looking for a dependable and skilled Webflow Enterprise partner.</p><div class="stars">★★★★★</div></div>
+      <div class="q reveal"><div class="who"><i class="av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4.5"/><path d="M3.5 22c0-4.9 3.9-8 8.5-8s8.5 3.1 8.5 8z"/></svg></i><span><b>Webflow</b><small>@webflow</small></span></div><p>Amazing work, as always!</p><div class="likes">♡ 3</div></div>
+      <div class="q reveal"><div class="who"><i class="av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4.5"/><path d="M3.5 22c0-4.9 3.9-8 8.5-8s8.5 3.1 8.5 8z"/></svg></i><span><b>Annette Herz</b><small>Partner, Compass Marketing</small></span></div><p>Hedrick helped us to prioritize what needed to be done to "fix" our website and was able to make the revisions far faster than we could have ever done. They allowed us to focus on our business by taking this off of our "to do" list.</p><div class="stars">★★★★★</div></div>
+      <div class="q reveal"><div class="who"><i class="av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4.5"/><path d="M3.5 22c0-4.9 3.9-8 8.5-8s8.5 3.1 8.5 8z"/></svg></i><span><b>Eric Migicovsky</b><small>@ericmigi</small></span></div><p>Thanks for all the sweet webpages over the years! Here's to many more</p><div class="likes">♡ 4</div></div>
+      <div class="q reveal"><div class="who"><i class="av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4.5"/><path d="M3.5 22c0-4.9 3.9-8 8.5-8s8.5 3.1 8.5 8z"/></svg></i><span><b>Juan Agrón</b><small>Designer, Recidiviz</small></span></div><p>Hedrick’s flexibility and tactical approach makes them a pleasure to work with.</p><div class="stars">★★★★★</div></div>
+      <div class="q reveal"><div class="who"><i class="av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4.5"/><path d="M3.5 22c0-4.9 3.9-8 8.5-8s8.5 3.1 8.5 8z"/></svg></i><span><b>Eric Slesinger</b><small>VC</small></span></div><p>Our Webflow CMS is super easy for us to use and its modularity will help as we grow. Working with Hedrick was easy: they’re responsive via asynchronous written communication and live calls.</p><div class="stars">★★★★★</div></div>
     </div>
   </div>
 </section>
@@ -618,7 +621,7 @@ document.addEventListener("submit",function(e){
 // resources row (copy from the approved resources page)
 function renderRes(){
   var g=document.getElementById("resrow");if(!g||!window.RES)return;
-  g.innerHTML=RES.posts.map(function(p,i){return '<a class="rcard" href="https://hedrick.io/resources" target="_blank" rel="noopener"><span class="num">'+String(i+1).padStart(2,"0")+'</span><h3>'+esc(p[0])+'</h3><p>'+esc(p[1])+'</p><span class="rm">Read more →</span></a>';}).join('');
+  g.innerHTML=RES.posts.map(function(p,i){return '<div class="rcard"><span class="num">'+String(i+1).padStart(2,"0")+'</span><h3>'+esc(p[0])+'</h3><p>'+esc(p[1])+'</p><span class="rm">Read more →</span></div>';}).join('');
 }
 renderRes();
 // drag to scroll the resources row
