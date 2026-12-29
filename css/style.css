@@ -49,3 +49,6 @@ h2{font-size:1.6rem;line-height:1.25;margin:28px 0 8px}
 a.card{display:block;color:var(--ink);text-decoration:none;transition:transform .2s,box-shadow .2s}
 a.card:hover,a.card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
 .label{cursor:pointer}
+
+.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:28px 36px;align-items:center;margin:36px 0;padding:28px 0;border-top:1px solid #eee;border-bottom:1px solid #eee}
+.clients img{width:100%;max-height:44px;object-fit:contain;filter:grayscale(1);opacity:.75}
