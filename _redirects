@@ -1,2 +1,4 @@
-# Paths are unchanged, so no redirects are needed yet.
-# Add old-to-new rules here if any path changes. Test after DNS moves.
+# Staging is one page (index.html). Deep links to services load it and open the right service.
+/services/* /index.html 200
+/resources /index.html 200
+/resources/ /index.html 200
