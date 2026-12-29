@@ -109,8 +109,17 @@ section{padding:112px 0}
 
 .card p{color:var(--muted);margin:0;font-size:15px}
 .num{display:inline-block;background:var(--red);color:#fff;border-radius:999px;padding:3px 12px;font-weight:700;font-size:13px;transition:background .35s,color .35s}
-.svc-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.svc-list>a{display:block}
+.svc-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;grid-auto-rows:1fr}
+.svc-list>a{display:flex}
+.svc-list>a>.row{flex:1}
+@media (min-width:861px){
+  .svc-list{grid-template-columns:repeat(8,1fr)}
+  .svc-list>a{grid-row:1;grid-column:span 2}
+  .svc-list>a:nth-child(n+5){grid-row:2}
+  .svc-list>a:nth-child(5){grid-column:2 / span 2}
+  .svc-list>a:nth-child(6){grid-column:4 / span 2}
+  .svc-list>a:nth-child(7){grid-column:6 / span 2}
+}
 .row{border:1px solid var(--line);border-radius:20px;padding:26px 28px;background:#fff;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,border-color .45s}
 
 .svc-list>a:hover .row{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.09);border-color:transparent}
@@ -139,7 +148,7 @@ section{padding:112px 0}
 .row:last-child{border-bottom:1px solid var(--line)}
 .row span.arr{transition:transform .3s;color:var(--red)}
 .row:hover span.arr{transform:translateX(6px)}
-.svc-list a{display:block}
+.svc-list a{display:flex}
 .svc-list a:hover .row span.arr{transform:translateX(6px)}
 .page-h{padding:96px 6vw 40px}
 .page-h h1{font-size:clamp(2.4rem,6vw,4.8rem)}
