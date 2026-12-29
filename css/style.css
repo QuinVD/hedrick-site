@@ -112,3 +112,13 @@ nav a,.dd-btn{font-size:.95rem;font-weight:500;line-height:1.4}
 p{color:#111}
 h3{font-weight:700}
 body{font-size:17px}
+
+/* v1.19: option C (Blend) applied across the site */
+h1{font-size:clamp(2.6rem,7vw,5.9rem);line-height:1;letter-spacing:-.035em;font-weight:800}
+h2{font-weight:800;letter-spacing:-.025em}
+.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:24px 36px;align-items:center;padding:28px 0;margin:40px 0}
+.clients .track{display:contents}
+.card,a.card{border-radius:16px}
+.cta,nav a.cta{border-radius:999px;padding:11px 20px;font-weight:600}
+.eyebrow{font-weight:600;letter-spacing:.1em}
+@media (max-width:600px){h1{font-size:clamp(2.4rem,11vw,3.2rem)}}
