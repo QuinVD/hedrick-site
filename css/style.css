@@ -52,3 +52,28 @@ a.card:hover,a.card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 2
 
 .clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:28px 36px;align-items:center;margin:36px 0;padding:28px 0;border-top:1px solid #eee;border-bottom:1px solid #eee}
 .clients img{width:100%;max-height:44px;object-fit:contain;opacity:1}
+
+/* v1.13 reskin layer: Notion-like spacing and type, restrained motion. Copy and nav unchanged. */
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:17px;line-height:1.65;color:#111;letter-spacing:-.005em}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+h2{font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:-.02em;font-weight:700}
+h3{font-size:1.2rem;font-weight:650;letter-spacing:-.01em}
+main section{padding:96px 0}
+main section + section{border-top:0}
+p{color:#4b4b52}
+.eyebrow{font-size:.8rem;letter-spacing:.12em}
+.site-header{padding:18px 6vw;border-bottom:1px solid #f0efed;backdrop-filter:saturate(1.2) blur(8px);background:rgba(255,255,255,.92)}
+nav a{font-weight:500;font-size:.95rem;color:#111}
+nav a.cta,.cta{border-radius:999px;font-weight:600;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+.card,a.card{border:1px solid #ecebe8;border-radius:16px;padding:28px;background:#fff}
+a.card:hover,a.card:focus-visible{box-shadow:0 14px 32px rgba(0,0,0,.07)}
+.label{border-width:1.5px;font-weight:650}
+.clients{gap:36px 48px;padding:40px 0;margin:48px 0;border-color:#f0efed}
+.clients img{max-height:40px;opacity:1}
+.callout{background:#faf9f7;border-left:3px solid var(--orange);border-radius:12px;padding:18px 22px}
+.site-footer{padding:56px 6vw;color:#6b6b72}
+.reveal{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.reveal.d1{animation-delay:.08s}.reveal.d2{animation-delay:.16s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.reveal{animation:none}a.card{transition:none}}
+@media (max-width:600px){body{font-size:16px}main section{padding:64px 0}.card,a.card{padding:22px}}
