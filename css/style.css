@@ -44,3 +44,8 @@ h1{max-width:900px}
 .panel .viewall{display:inline-block;margin-top:10px;border:1px solid #d9d6d2;border-radius:999px;padding:8px 16px;text-align:center}
 nav kbd{font:inherit;font-size:.75rem;background:rgba(255,255,255,.22);border-radius:6px;padding:2px 6px;margin-left:6px}
 @media (max-width:600px){nav{display:contents}nav>*{order:3}nav a.cta{order:2}.panel{position:fixed;left:5vw;right:5vw;top:auto;min-width:0}.cta kbd{display:none}}
+
+h2{font-size:1.6rem;line-height:1.25;margin:28px 0 8px}
+a.card{display:block;color:var(--ink);text-decoration:none;transition:transform .2s,box-shadow .2s}
+a.card:hover,a.card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.label{cursor:pointer}
