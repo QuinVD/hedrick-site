@@ -51,4 +51,4 @@ a.card:hover,a.card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 2
 .label{cursor:pointer}
 
 .clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:28px 36px;align-items:center;margin:36px 0;padding:28px 0;border-top:1px solid #eee;border-bottom:1px solid #eee}
-.clients img{width:100%;max-height:44px;object-fit:contain;filter:grayscale(1);opacity:.75}
+.clients img{width:100%;max-height:44px;object-fit:contain;opacity:1}
