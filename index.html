@@ -590,7 +590,7 @@ document.addEventListener("click",function(e){
 // small enquiry form used at the foot of each service page
 function miniForm(kind){return '<form class="hform" data-kind="'+esc2(kind)+'" style="max-width:640px"><input class="hp" name="website" tabindex="-1" autocomplete="off"><div class="row2"><label>Name<input name="name" required></label><label>Email<input name="email" type="email" required></label></div><label>How can we help?<textarea name="message" rows="3"></textarea></label><button type="submit">Send enquiry</button><p class="ok">Thanks. We\'ll be in touch within one working day.</p></form>';}
 
-// enquiry forms: post to FORM_ENDPOINT when set, otherwise open an email to hi@hedrick.io
+// enquiry forms: post to FORM_ENDPOINT when set. On staging it is empty, so nothing is sent and no email app opens.
 var FORM_ENDPOINT="";
 document.addEventListener("submit",function(e){
   var f=e.target;
@@ -609,11 +609,9 @@ document.addEventListener("submit",function(e){
       .catch(function(){ok.textContent="Something went wrong. Please email hi@hedrick.io.";f.classList.add("sent");})
       .finally(function(){btn.disabled=false;});
   } else {
-    var body=Object.keys(payload).map(function(k){return k+": "+payload[k];}).join("\n");
-    ok.textContent="Opening your email app with these details. If nothing opens, email hi@hedrick.io.";
+    ok.textContent="Staging only: forms are switched off, so nothing was sent.";
     f.classList.add("sent");
     btn.disabled=false;
-    window.location.href="mailto:hi@hedrick.io?subject="+encodeURIComponent("New enquiry: "+payload.form)+"&body="+encodeURIComponent(body);
   }
 });
 
